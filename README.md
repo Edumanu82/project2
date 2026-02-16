@@ -1,10 +1,10 @@
-# Project 2 - *Name of App Here*
+# Project 2 - Be Real Clone
 
-Submitted by: **Your Name Here**
+Submitted by: Eduardo Sanchez
 
-**Name of your app** is an app that ... [TODO] 
+**Name of your app** is an app that is a replica of Be real that user post images from their albums, and let user have a feed to go through and log in sign up functionality.
 
-Time spent: **X** hours spent in total
+Time spent: 4 hours spent in total
 
 ## Required Features
 
